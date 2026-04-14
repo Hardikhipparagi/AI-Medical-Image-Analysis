@@ -4,9 +4,17 @@
 
 This project uses Deep Learning (CNN) to analyze Chest X-ray images and detect Pneumonia.
 
+It simulates a real-world AI-assisted diagnosis system used in hospitals and radiology centers.
+
+---
+
 ## 🎯 Problem Statement
 
-Manual diagnosis is slow and error-prone. This system assists doctors with faster AI-based predictions.
+Manual diagnosis of medical images is time-consuming and prone to human error.
+
+This system helps doctors by providing fast and accurate AI-based predictions.
+
+---
 
 ## 🛠️ Tech Stack
 
@@ -15,36 +23,70 @@ Manual diagnosis is slow and error-prone. This system assists doctors with faste
 * OpenCV
 * Flask
 
+---
+
 ## 📂 Dataset
 
 Chest X-ray dataset (Kaggle)
 
+---
+
 ## ⚙️ Features
 
 ✔ Image classification (Normal vs Pneumonia)
-✔ Model training pipeline
+✔ CNN-based model training
 ✔ Accuracy evaluation
 ✔ REST API for predictions
 
+---
+
 ## 📊 Results
 
-* Accuracy: (ADD YOUR VALUE)
+* Accuracy: **(ADD YOUR VALUE HERE)**
 * Confusion Matrix included
 
-## 🌐 API Demo
+---
 
-POST /predict → returns diagnosis
+## 🌐 API Usage
+
+### Endpoint:
+
+POST /predict
+
+### Input:
+
+* Image file (X-ray)
+
+### Output:
+
+```json
+{
+  "Prediction": "Pneumonia"
+}
+```
+
+---
 
 ## 📸 Outputs
 
-(Add screenshots here)
+
+
+---
 
 ## ⚠️ Disclaimer
 
-This is a learning project and not a medical diagnostic tool.
+This project is for educational purposes only and not for real medical diagnosis.
+
+---
 
 ## 💡 Future Improvements
 
 * Transfer Learning (MobileNet)
 * Web UI (Streamlit)
-* Multi-class classification
+* Multi-disease detection
+
+---
+
+## 👨‍💻 Author
+
+Hardik Hipparagi
